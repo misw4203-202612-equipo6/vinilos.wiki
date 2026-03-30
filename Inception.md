@@ -2,8 +2,6 @@
 
 # Inception
 
-
-
 ## Product Backlog
 
 Las historias de usuario definidas para el sistema fueron concebidas a partir de la identificación de dos grandes categorías funcionales: gestión y exploración. Por un lado, las historias de gestión agrupan aquellas funcionalidades orientadas a la creación, modificación y relación de la información dentro del sistema, así como la interacción directa del usuario con dicha información. En esta categoría se incluyen las historias 
@@ -29,7 +27,6 @@ En este sentido, las historias de gestión seleccionadas permiten no solo constr
 No obstante, también se incorporaron historias de exploración con el propósito de evidenciar las capacidades potenciales del sistema desde la perspectiva del usuario final. Estas funcionalidades permiten navegar el catálogo de álbumes, explorar artistas y coleccionistas, y consultar su información relevante, mostrando cómo la información gestionada se traduce en una experiencia de usuario significativa.
 En conjunto, esta selección permite construir un MVP equilibrado, donde se prioriza la solidez en la gestión de la información y la interacción del usuario, sin dejar de lado la demostración del valor del sistema a través de sus capacidades de exploración.
 
-
 | HU  | Nombre | Puntos | Sprint |
 |-----|--------|--------|--------|
 | HU01 | Consultar catálogo de álbumes | 2 | Sprint 1 |
@@ -43,7 +40,10 @@ En conjunto, esta selección permite construir un MVP equilibrado, donde se prio
 | HU11 | Agregar álbum a coleccionista | 5 | Sprint 3 |
 | HU15 | Agregar un álbum a un artista| 5 | Sprint 3 |
 
+Las tareas de implementación asociadas a cada historia de usuario se encuentran dentro de los issues del repositorio, organizadas como sub-issues en el issue correspondiente a cada historia.
+
+* [Issues del proyecto](https://github.com/misw4203-202612-equipo6/vinilos/issues)
+
 ## Diseño UX/UI
 
 [wireframe](https://github.com/user-attachments/files/26338043/wireframe.pdf)
-
