@@ -1,12 +1,21 @@
-# Wiki del Proyecto
+# Información del equipo
 
 ## Integrantes
-- Ramón Espinosa
-- Juan José Córdoba
-- Héctor Melgarejo
-- Diego Fernando Jojoa Salas
 
----
+* Ramón Espinosa - e.espinosa@uniandes.edu.co
+* Juan José Córdoba - j.cordobav@uniandes.edu.co
+* Héctor Melgarejo - h.melgarejoa@uniandes.edu.co
+* Diego Fernando Jojoa Salas - d.jojoas@uniandes.edu.co
+
+## Acuerdos
+
+* [Contrado de trabajo de equipo](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Contrato-equipo-%E2%80%90-reglas-de-trabajo)
+
+## Reuniones
+
+* [Reunión semana 1](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Reuni%C3%B3n-de-equipo-semana-1)
+
+# Información del proyecto
 
 ## Iteraciones
 
@@ -14,10 +23,3 @@
 - [[Sprint 1]]
 - [[Sprint 2]]
 - [[Sprint 3]]
-
----
-
-## Descripción del proyecto
-
-
----
