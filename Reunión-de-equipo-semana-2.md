@@ -1,17 +1,17 @@
-## 1. Información general
+## Información general
 Fecha:
 Hora inicio / fin:
 Lugar / Medio: (presencial, Teams, Meet, etc.)
 Facilitador:
 Redactor:
 
-## 2. Asistentes
+## Asistentes
 
-## 3. Objetivo de la reunión
+## Objetivo de la reunión
 
 Breve descripción de qué se buscaba lograr.
 
-## 4. Temas tratados
+## Temas tratados
 
 Lista estructurada de temas:
 
@@ -22,12 +22,12 @@ Tema 2
 Resumen:
 Puntos clave:
 
-## 5. Decisiones tomadas
+## Decisiones tomadas
 
-## 6. Tareas / Acciones
+## Tareas / Acciones
 
-## 7. Riesgos / Bloqueos
+## Riesgos / Bloqueos
 
-## 8. Comentarios adicionales
+## Comentarios adicionales
 
-## 9. Próxima reunión
+## Próxima reunión
