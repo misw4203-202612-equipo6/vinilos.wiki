@@ -44,8 +44,8 @@ Las tareas de implementación asociadas a cada historia de usuario se encuentran
 
 ## Diseño UX/UI
 
-[wireframe](https://github.com/user-attachments/files/26338043/wireframe.pdf)
+* [wireframe](https://github.com/user-attachments/files/26338043/wireframe.pdf)
 
 ## Correcciones
 
-[Evidencias correciones equipo uniandes](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Evidencias-correcci%C3%B3n-comentarios-equipo-uniandes)
+* [Evidencias correciones equipo uniandes](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Evidencias-correcci%C3%B3n-comentarios-equipo-uniandes)
