@@ -9,7 +9,7 @@
 
 ## Acuerdos
 
-* [Contrado de trabajo de equipo](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Contrato-equipo-%E2%80%90-reglas-de-trabajo)
+* [Contrato de trabajo de equipo](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Contrato-equipo-%E2%80%90-reglas-de-trabajo)
 
 ## Reuniones
 
