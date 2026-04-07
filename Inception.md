@@ -1,7 +1,5 @@
 [Inicio](Home) | [Sprint 1](Sprint-1) | [Sprint 2](Sprint-2) | [Sprint 3](Sprint-3)
 
-# Inception
-
 ## Product Backlog
 
 Las historias de usuario definidas para el sistema fueron concebidas a partir de la identificación de dos grandes categorías funcionales: gestión y exploración. Por un lado, las historias de gestión agrupan aquellas funcionalidades orientadas a la creación, modificación y relación de la información dentro del sistema, así como la interacción directa del usuario con dicha información. En esta categoría se incluyen las historias 
