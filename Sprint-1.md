@@ -4,8 +4,8 @@
 
 ## Diseño arquitectónico
 
-* [Diagrama de clases](url)
-* [Diagrama de paquetes](url)
+* [Diagrama de clases](https://drive.google.com/file/d/1v_7ZCLJzhGwKpM6_Vu0ZaRfiW-iZpojP/view?usp=sharing)
+* [Diagrama de paquetes](https://drive.google.com/file/d/1T8X_2Zdt2p8jEz14UDfOQUCkRt7EgFnT/view?usp=sharing)
 
 ## Estrategia de pruebas
 
