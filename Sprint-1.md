@@ -5,6 +5,12 @@
 ## Checklists
 
 * [Semana 1](url)
+> * El equipo Uniandes puede acceder al repositorio.
+> * La wiki del repositorio tiene la información de la estrategia de pruebas de la iteración (E2E manuales y basadas en API) y el diseño arquitectónico. 
+> * El repositorio muestra el uso de GitFlow. Recuerde que la integración en la rama de desarrollo debe hacerse mediante pull requests (PRs) y con la opción “squash and merge”.
+> * El repositorio tiene el código inicial del proyecto.
+> * El tablero del proyecto muestra los issues del proyecto para las 3 iteraciones de desarrollo. Los issues deben estar asignados a los miembros del equipo.
+
 * [Semana 2](url)
 
 ## Diseño arquitectónico
