@@ -2,6 +2,11 @@
 
 # Sprint 1
 
+## Checklists
+
+* [Semana 1](url)
+* [Semana 2](url)
+
 ## Diseño arquitectónico
 
 * [Diagrama de clases](https://drive.google.com/file/d/1v_7ZCLJzhGwKpM6_Vu0ZaRfiW-iZpojP/view?usp=sharing)
