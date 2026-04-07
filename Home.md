@@ -19,7 +19,7 @@
 
 ## Retrospectivas
 
-* [Retrospectiva inception](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Reuni%C3%B3n-de-equipo-semana-1)
+* [Retrospectiva inception](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Retrospectiva-inception)
 
 # Información del proyecto
 
