@@ -15,7 +15,7 @@
 
 > * Retrospectiva inception
 > * Reunión de equipo semana 3
-> * Entrega avance de la iteración 1 semana 3
+> * Entrega avance de la iteración 1 semana 3:
 > > * ~~El equipo Uniandes puede acceder al repositorio.~~
 > > * La wiki del repositorio tiene la información de la estrategia de pruebas de la iteración (E2E manuales y basadas en API) y el diseño arquitectónico. 
 > > * El repositorio muestra el uso de GitFlow. Recuerde que la integración en la rama de desarrollo debe hacerse mediante pull requests (PRs) y con la opción “squash and merge”.
