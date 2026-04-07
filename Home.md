@@ -15,6 +15,11 @@
 
 * [Reunión semana 1](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Reuni%C3%B3n-de-equipo-semana-1)
 * [Reunión semana 2](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Reuni%C3%B3n-de-equipo-semana-2)
+* [Reunión semana 2](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Reuni%C3%B3n-de-equipo-semana-3)
+
+## Retrospectivas
+
+* [Retrospectiva inception](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Reuni%C3%B3n-de-equipo-semana-1)
 
 # Información del proyecto
 
