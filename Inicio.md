@@ -21,6 +21,13 @@
 
 * [Retrospectiva inception](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Retrospectiva-inception)
 
+## Checklists de entregas
+
+* [Inception](url)
+* [Sprint 1](url)
+* [Sprint 3](url)
+* [Sprint 3](url)
+
 # Información del proyecto
 
 ## Iteraciones
