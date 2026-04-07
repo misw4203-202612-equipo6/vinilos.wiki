@@ -23,10 +23,10 @@
 
 ## Checklists de entregas
 
-* [Inception](url)
-* [Sprint 1](url)
-* [Sprint 3](url)
-* [Sprint 3](url)
+* [Checklists entregas inception](url)
+* [Checklists entregas sprint 1](url)
+* [Checklists entregas sprint 2](url)
+* [Checklists entregas sprint 3](url)
 
 # Información del proyecto
 
