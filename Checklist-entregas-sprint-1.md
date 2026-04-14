@@ -2,8 +2,8 @@
 
 * Semana 1
 
-> * Retrospectiva inception
-> * Autoevaluaciones y coevaluaciones 
+> * ~~Retrospectiva inception~~
+> * ~~Autoevaluaciones y coevaluaciones~~
 > * Reunión de equipo semana 3
 > * Entrega avance de la iteración 1 semana 3:
 > > * ~~El equipo Uniandes puede acceder al repositorio.~~
