@@ -4,7 +4,7 @@
 
 > * ~~Retrospectiva inception~~
 > * ~~Autoevaluaciones y coevaluaciones~~
-> * Reunión de equipo semana 3
+> * ~~Reunión de equipo semana 3~~
 > * Entrega avance de la iteración 1 semana 3:
 > > * ~~El equipo Uniandes puede acceder al repositorio.~~
 > > * La wiki del repositorio tiene la información de la estrategia de pruebas de la iteración (E2E manuales y basadas en API) y el diseño arquitectónico. 
