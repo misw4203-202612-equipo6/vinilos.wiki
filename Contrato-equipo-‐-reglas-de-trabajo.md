@@ -1,6 +1,6 @@
 # Contrato de Trabajo en Equipo
 
-## 🤝 Acuerdos del equipo
+## Acuerdos del equipo
 
 - **Puntualidad en reuniones:**  
   Todos los integrantes se conectarán al menos 5 minutos antes de la hora acordada.
@@ -18,7 +18,7 @@
   Se mantendrá un ambiente de respeto y decisiones consensuadas.
 
 
-## 🛠️ Metodología de trabajo
+## Metodología de trabajo
 
 - **Reunión semanal:**  
   Lunes, mínimo 1 hora (7:00 p.m.) por Teams o Meet.
