@@ -44,3 +44,7 @@ Hablar sobre los compromisos del equipo para la semana 2.
 * Fecha: 06/04/2026
 * Hora inicio / fin: 7:00 pm - 7:30 pm
 * Medio: Zoom
+
+## Evidencia
+
+<img width="1562" height="709" alt="image" src="https://github.com/user-attachments/assets/f8a32eb3-39e5-4990-af98-ea3683df9351" />
