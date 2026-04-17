@@ -1,5 +1,3 @@
-# Checklist
-
 **Prácticas ágiles (15 puntos)**
 
 | Aspecto | Puntos |
