@@ -6,4 +6,4 @@
 
 ## Estrategia de pruebas
 
-* [Estrategia de pruebas](https://docs.google.com/document/d/1v04caYLvmnluNqcLCPcDQWDDzkrDlfHe/edit?usp=sharing&ouid=112876397485104205622&rtpof=true&sd=true)
+* [Estrategia de pruebas](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Estrategia-de-pruebas)
