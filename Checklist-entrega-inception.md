@@ -1,4 +1,4 @@
-Prácticas ágiles (30 puntos)
+**Prácticas ágiles (30 puntos)**
 
 | Aspecto | Puntos |
 |--------|--------|
@@ -10,9 +10,7 @@ Prácticas ágiles (30 puntos)
 | Los comentarios del equipo Uniandes fueron tenidos en cuenta en la versión final. | 4 |
 | Hay evidencia de la reunión de equipo de la semana 1 y 2. Puede ser un acta, una bitácora, un video, etc. | 6 |
 
----
-
-Documentación (30 puntos)
+**Documentación (30 puntos)**
 
 | Aspecto | Puntos |
 |--------|--------|
@@ -20,9 +18,7 @@ Documentación (30 puntos)
 | La wiki tiene la descripción del backlog de producto, puntos de las historias de usuario, listado de tareas, diseño de UI | 12 |
 | La wiki incluye la franja de reunión que el equipo tiene los lunes y las reglas de trabajo definidas por el equipo | 12 |
 
----
-
-Diseño y construcción (40 puntos)
+**Diseño y construcción (40 puntos)**
 
 | Aspecto | Puntos |
 |--------|--------|
