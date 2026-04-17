@@ -24,7 +24,7 @@ Hablar sobre los compromisos del equipo para la semana 3.
 
 ## Decisiones Tomadas
 
-
+Sin contenido
 
 ## Tareas / Acciones
 
@@ -40,7 +40,7 @@ Hablar sobre los compromisos del equipo para la semana 3.
 
 ## Comentarios adicionales
 
-
+Sin contenido
 
 ## Próxima reunión
 * **Fecha**: 20/04/2026
