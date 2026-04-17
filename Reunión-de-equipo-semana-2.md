@@ -16,10 +16,7 @@ Hablar sobre los compromisos del equipo para la semana 2.
 
 ## Temas tratados
 
-- Resultados obtenidos del avance del inception
-  - **Resumen:** Se discutieron los comentarios recibidos sobre el avance del inception entregado en la semana 1, identificando las rúbricas de calificación afectadas y definiendo acciones de mejora para asegurar una mejor evaluación en la entrega final del inception.
-  - **Puntos clave:**
-
+- **Resultados obtenidos del avance del inception:** Se discutieron los comentarios recibidos sobre el avance del inception entregado en la semana 1, identificando las rúbricas de calificación afectadas y definiendo acciones de mejora para asegurar una mejor evaluación en la entrega final del inception.
 
 ## Decisiones tomadas
 
