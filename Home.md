@@ -23,8 +23,8 @@
 
 ## Checklists de entregas
 
-* [Checklists entregas inception](url)
-* [Checklists entregas sprint 1](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Checklist-entregas-sprint-1)
+* [Checklists entregas inception](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Checklist-entrega-inception)
+* [Checklists entregas sprint 1](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Checklist-entrega-sprint-1)
 
 # Información del proyecto
 
