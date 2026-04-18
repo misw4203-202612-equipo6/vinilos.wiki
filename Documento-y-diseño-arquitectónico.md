@@ -1,4 +1,4 @@
-# Arquitectura de software del proyecto Vinilos - Sprint 1
+# Arquitectura de Software del proyecto Vinilos - Sprint 1
 
 ## 1. Descripción general de la arquitectura
 
@@ -31,38 +31,32 @@ Flujo implementado de referencia (catálogo de álbumes):
 5. AlbumService apunta al endpoint GET /albums del backend.
 6. Los datos regresan a la UI mediante StateFlow.
 
-Nota de implementación actual:
-- La vista AlbumListScreen ejecuta loadAlbumsMock(), por lo que el flujo remoto loadAlbums() existe pero no es el que se invoca en pantalla actualmente.
-- Las vistas de artistas y coleccionistas cargan datos mock desde sus ViewModel.
-
 ---
 
 ## 2. Diagramas arquitectónicos
 
 ### 2.1 Diagrama de Componentes
 
-<img width="1454" height="388" alt="imagen" src="https://github.com/user-attachments/assets/2a13fbdf-e283-4b40-a475-e5aad131d614" />
-
+<img width="1263" height="255" alt="imagen" src="https://github.com/user-attachments/assets/5ab237e7-deed-4739-bc96-92f181e07f11" />
 
 ### 2.2 Diagrama de Paquetes
 
-<img width="2026" height="1049" alt="imagen" src="https://github.com/user-attachments/assets/db71253f-d8b9-469b-9db3-95e6f0bfe9ab" />
-
+<img width="1819" height="1049" alt="imagen" src="https://github.com/user-attachments/assets/ce9bb193-43f4-402d-8ee5-355dc9474afd" />
 
 
 ### 2.3 Diagrama de contexto del sistema
 
-<img width="886" height="245" alt="imagen" src="https://github.com/user-attachments/assets/1fefa7f1-5dc0-4b9b-af1b-30c7c84f1f3b" />
+<img width="676" height="149" alt="imagen" src="https://github.com/user-attachments/assets/d213d5cd-3104-4ef7-9434-9daa22db69fd" />
 
 
 ### 2.4 Diagrama de Clases
 
-<img width="4034" height="1334" alt="imagen" src="https://github.com/user-attachments/assets/85f020cd-352c-4eb7-a396-cc474975eed6" />
+<img width="2423" height="950" alt="imagen" src="https://github.com/user-attachments/assets/bb6f0722-6430-4742-87b0-97b8eebde0e3" />
 
 
 ### 2.4 Diagrama de dominio simplificado (modelos de negocio)
 
-<img width="714" height="937" alt="imagen" src="https://github.com/user-attachments/assets/bb975a1c-f9c1-459a-9657-3b22ab55f9c5" />
+<img width="714" height="937" alt="imagen" src="https://github.com/user-attachments/assets/d8d29dfd-c39e-46a4-95f5-9ae44c255ad6" />
 
 
 ---
@@ -85,7 +79,8 @@ Beneficio:
 ### 3.2 Repository
 Implementación:
 
-- En móvil: AlbumRepository.
+- En móvil: AlbumRepository (implementado).
+- En móvil: PerformerRepository y CollectorRepository (pendiente).
 - En backend: repositorios TypeORM inyectados en servicios de dominio.
 
 Problema que resuelve:
@@ -95,8 +90,9 @@ Problema que resuelve:
 ### 3.3 Service Adapter
 Implementación:
 
-- AlbumService (contrato de endpoints con Retrofit).
-- RetrofitInstance (configuración HTTP y serialización).
+- AlbumService (contrato de endpoints con Retrofit, implementado).
+- RetrofitInstance (configuración HTTP y serialización, implementado con BASE_URL placeholder).
+- Servicios para performers y collectors (pendiente en mobile_app).
 
 Problema que resuelve:
 - Encapsula detalles de comunicación remota.
