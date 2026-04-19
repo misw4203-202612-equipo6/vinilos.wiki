@@ -70,7 +70,7 @@ Para lograr este propósito, se plantean los siguientes objetivos:
 - **Construir una línea base de conocimiento de la aplicación:** Comprender el comportamiento general de las funcionalidades principales de la aplicación mediante la ejecución de pruebas exploratorias manuales, con el fin de identificar escenarios relevantes de prueba y posibles defectos tempranos.
 - **Definir y consolidar escenarios de prueba E2E:** Identificar, estructurar y documentar escenarios de prueba que cubran los flujos críticos de la aplicación, incluyendo funcionalidades de consulta, creación y asociación de entidades (álbumes, artistas y coleccionistas).
 - **Validar el comportamiento funcional del sistema:** Ejecutar pruebas E2E manuales que permitan verificar que la aplicación cumple con los requerimientos funcionales desde la perspectiva del usuario final, asegurando la correcta interacción entre las diferentes pantallas y componentes.
-- **Implementar pruebas automatizadas para regresión:** Diseñar e implementar pruebas automatizadas utilizando Espresso sobre los flujos críticos de la aplicación, con el objetivo de detectar regresiones y validar de manera continua la estabilidad del sistema en nuevas versiones.
+- **Implementar pruebas automatizadas para regresión:** Diseñar e implementar pruebas automatizadas utilizando Compose UI Test (herramienta oficial de Android) sobre los flujos críticos de la aplicación, con el objetivo de detectar regresiones y validar de manera continua la estabilidad del sistema en nuevas versiones.
 - **Detectar defectos en la interfaz y experiencia de usuario:** Identificar problemas relacionados con la interfaz gráfica, la navegación y la interacción del usuario, priorizando la detección de errores que afecten la usabilidad y la consistencia visual de la aplicación.
 - **Garantizar la estabilidad de la aplicación:** Evaluar el comportamiento de la aplicación ante diferentes escenarios de uso, con el fin de detectar fallos críticos como cierres inesperados, bloqueos o comportamientos inconsistentes.
 
@@ -80,8 +80,8 @@ La ejecución de la estrategia de pruebas para la aplicación Vinilos se realiza
 Cada iteración de pruebas tendrá una duración equivalente al sprint. No obstante, la ejecución formal de las pruebas se llevará a cabo sobre una versión candidata a liberación (release candidate) que integre las funcionalidades desarrolladas durante la iteración.
 Durante cada iteración se contemplan las siguientes fases:
 - **Fase inicial:** pruebas exploratorias manuales para comprender las nuevas funcionalidades e identificar escenarios de prueba. 
-- **Fase intermedia:** definición de casos de prueba E2E y su implementación en pruebas automatizadas utilizando Espresso. 
-- **Fase final (sobre release candidate):** ejecución de pruebas E2E manuales y pruebas automatizadas con Espresso para validar la funcionalidad y detectar regresiones antes de la liberación. 
+- **Fase intermedia:** definición de casos de prueba E2E y su implementación en pruebas automatizadas utilizando Compose UI Test (herramienta oficial de Android). 
+- **Fase final (sobre release candidate):** ejecución de pruebas E2E manuales y pruebas automatizadas con Compose UI Test (herramienta oficial de Android) para validar la funcionalidad y detectar regresiones antes de la liberación. 
 
 Este enfoque permite validar la aplicación sobre versiones estables, asegurando la calidad antes de cada release.
 
@@ -93,12 +93,12 @@ La ejecución de esta estrategia de pruebas estará a cargo del mismo equipo de 
 
 - **Recurso:** QA tester de aplicaciones móviles
 - **Cantidad:** 4
-- **Justificación:** El uso de estos recursos humanos es esencial, ya que permite el diseño, la ejecución y el análisis de resultados de la estrategia de pruebas aplicada a la aplicación bajo pruebas (ABP). Cada ingeniero contará con una disponibilidad de 12 horas semanales, destinadas a la ejecución de pruebas exploratorias, pruebas E2E manuales y la implementación de pruebas automatizadas con Espresso.
+- **Justificación:** El uso de estos recursos humanos es esencial, ya que permite el diseño, la ejecución y el análisis de resultados de la estrategia de pruebas aplicada a la aplicación bajo pruebas (ABP). Cada ingeniero contará con una disponibilidad de 12 horas semanales, destinadas a la ejecución de pruebas exploratorias, pruebas E2E manuales y la implementación de pruebas automatizadas con Compose UI Test (herramienta oficial de Android).
 
 ### 2.3.2 Recursos computacionales
 - **Recurso:** Computador personal con capacidades para desarrollo Android
 - **Cantidad:** 4
-- **Justificación:** Se requieren cuatro computadores personales que cuenten con las prestaciones necesarias para ejecutar Android Studio de manera adecuada, incluyendo la ejecución de emuladores, pruebas automatizadas con Espresso y demás herramientas asociadas al desarrollo y pruebas de aplicaciones móviles. Este recurso es fundamental para garantizar que los ingenieros puedan desarrollar, ejecutar y validar la estrategia de pruebas sin limitaciones técnicas.
+- **Justificación:** Se requieren cuatro computadores personales que cuenten con las prestaciones necesarias para ejecutar Android Studio de manera adecuada, incluyendo la ejecución de emuladores, pruebas automatizadas con Compose UI Test (herramienta oficial de Android) y demás herramientas asociadas al desarrollo y pruebas de aplicaciones móviles. Este recurso es fundamental para garantizar que los ingenieros puedan desarrollar, ejecutar y validar la estrategia de pruebas sin limitaciones técnicas.
 
 ## 2.4 TNT (Técnicas, Niveles y Tipos) de pruebas
 
@@ -144,7 +144,7 @@ Se definirán y ejecutarán escenarios de prueba que validen los flujos completo
 Estas pruebas permiten validar que la aplicación cumple con los requerimientos funcionales desde la perspectiva del usuario.
 
 ### 2.4.3.2 Pruebas funcionales E2E (automatizadas)
-Se implementarán pruebas automatizadas utilizando Espresso, con el objetivo de:
+Se implementarán pruebas automatizadas utilizando Compose UI Test (herramienta oficial de Android), con el objetivo de:
 - Ejecutar de forma repetible los flujos críticos 
 - Detectar regresiones en nuevas versiones 
 - Reducir el esfuerzo manual en pruebas repetitivas 
@@ -167,18 +167,18 @@ Se validará la correcta visualización de los componentes de la interfaz, inclu
 ## 2.5 Distribución de esfuerzo
 
 La distribución del esfuerzo en la estrategia de pruebas para la aplicación Vinilos se centra en la validación del frontend, con un enfoque en la interfaz gráfica (GUI), la navegación y los flujos funcionales desde la perspectiva del usuario.
-Como se ha definido previamente, la estrategia combina pruebas exploratorias manuales, pruebas funcionales E2E manuales y pruebas automatizadas con Espresso. Sin embargo, el esfuerzo no se distribuye de manera uniforme entre estas actividades.
+Como se ha definido previamente, la estrategia combina pruebas exploratorias manuales, pruebas funcionales E2E manuales y pruebas automatizadas con Compose UI Test (herramienta oficial de Android). Sin embargo, el esfuerzo no se distribuye de manera uniforme entre estas actividades.
 En una primera etapa, se realizarán pruebas exploratorias manuales, las cuales representarán un porcentaje menor del esfuerzo total. Estas pruebas tienen como objetivo construir una línea base de conocimiento sobre el comportamiento de la aplicación, identificar escenarios relevantes y descubrir posibles defectos en etapas tempranas. Adicionalmente, permitirán definir los casos de prueba que posteriormente serán formalizados.
 Posteriormente, una parte significativa del esfuerzo se destinará a la ejecución de pruebas funcionales E2E manuales, las cuales constituyen el principal mecanismo de validación de la aplicación. Estas pruebas cubrirán los flujos críticos relacionados con la consulta, creación y asociación de entidades (álbumes, artistas y coleccionistas), asegurando que la aplicación cumple con los requerimientos funcionales desde el punto de vista del usuario.
-Finalmente, se destinará un esfuerzo considerable a la implementación y ejecución de pruebas automatizadas con Espresso, enfocadas en los flujos críticos previamente identificados. Estas pruebas permitirán validar de forma repetible nuevas versiones de la aplicación, detectar regresiones y garantizar la estabilidad del sistema a lo largo del tiempo.
+Finalmente, se destinará un esfuerzo considerable a la implementación y ejecución de pruebas automatizadas con Compose UI Test (herramienta oficial de Android), enfocadas en los flujos críticos previamente identificados. Estas pruebas permitirán validar de forma repetible nuevas versiones de la aplicación, detectar regresiones y garantizar la estabilidad del sistema a lo largo del tiempo.
 A diferencia de estrategias más orientadas a automatización masiva, en este caso la automatización se aplicará de manera selectiva, priorizando escenarios estables y de alto impacto, mientras que la validación funcional seguirá dependiendo en gran medida de la ejecución manual.
 
 | Nivel   | Tipo de prueba                         | Técnica       | Herramienta | Objetivo                                                                 | Esfuerzo |
 |--------|----------------------------------------|--------------|------------|-------------------------------------------------------------------------|----------|
 | Sistema | Exploratorias                          | Manual        | N/A        | Comprender la aplicación, descubrir escenarios y detectar defectos tempranos | 15%      |
 | Sistema | Funcional E2E (flujos principales)     | Manual        | N/A        | Validar funcionalidades desde la perspectiva del usuario final           | 50%      |
-| Sistema | Funcional E2E (flujos críticos)        | Automatizada  | Espresso   | Detectar regresiones y validar comportamiento en nuevas versiones        | 30%      |
-| Sistema | Validaciones negativas                 | Automatizada  | Espresso   | Verificar manejo de errores y entradas inválidas                         | 5%       |
+| Sistema | Funcional E2E (flujos críticos)        | Automatizada  | Compose UI Test (herramienta oficial de Android)   | Detectar regresiones y validar comportamiento en nuevas versiones        | 30%      |
+| Sistema | Validaciones negativas                 | Automatizada  | Compose UI Test (herramienta oficial de Android)   | Verificar manejo de errores y entradas inválidas                         | 5%       |
 
 ## 3. Estrategia de ejecución
 La ejecución de las pruebas para la aplicación Vinilos se realizará mediante un enfoque iterativo, combinando pruebas manuales y automatizadas a lo largo del ciclo de desarrollo, con énfasis en la validación de flujos funcionales desde la perspectiva del usuario.
@@ -205,9 +205,9 @@ Estos incluirán:
 
 El objetivo es validar que la aplicación cumple con los requerimientos funcionales desde el punto de vista del usuario final.
 
-### 3.1.3 Automatización de regresión (Espresso)
+### 3.1.3 Automatización de regresión (Compose UI Test (herramienta oficial de Android))
 
-Los flujos críticos identificados durante las pruebas manuales serán automatizados utilizando Espresso, con el fin de:
+Los flujos críticos identificados durante las pruebas manuales serán automatizados utilizando Compose UI Test (herramienta oficial de Android), con el fin de:
 - Validar rápidamente nuevas versiones de la aplicación 
 - Detectar regresiones 
 - Reducir el esfuerzo manual en pruebas repetitivas 
@@ -251,7 +251,7 @@ Las pruebas se considerarán finalizadas cuando se cumplan las siguientes condic
 - Se han ejecutado los casos de prueba E2E definidos para las funcionalidades del release 
 - No existen defectos de severidad crítica abiertos 
 - Los defectos de severidad mayor han sido corregidos o documentados con un plan de acción 
-- Las pruebas automatizadas (Espresso) se ejecutan sin fallos en los flujos críticos   
+- Las pruebas automatizadas (Compose UI Test (herramienta oficial de Android)) se ejecutan sin fallos en los flujos críticos   
 - La aplicación presenta un comportamiento estable (sin crashes en escenarios principales)
 
 ### 3.6 Duración de la ejecución de las pruebas
@@ -262,7 +262,7 @@ Para la ejecución de la estrategia de pruebas de la aplicación Vinilos se util
 
 ### 3.7.1 Automatización de pruebas
 
-Se utilizará Espresso como herramienta principal para la automatización de pruebas E2E en la aplicación móvil.
+Se utilizará Compose UI Test (herramienta oficial de Android) como herramienta principal para la automatización de pruebas E2E en la aplicación móvil.
 Esta herramienta permitirá:
 
 - Automatizar flujos críticos de la aplicación 
