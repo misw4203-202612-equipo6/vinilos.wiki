@@ -33,13 +33,13 @@ Las funcionalidades core de la aplicación son:
 - Asociar álbum a un artista
 
 ## 1.5 Diagrama de arquitectura
-- [Diseño arquitectónico](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Dise%C3%B1o-arquitect%C3%B3nico)
+- [Diseño arquitectónico](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Documento-y-dise%C3%B1o-arquitect%C3%B3nico)
 
 ## 1.6 Diagrama de contexto
-- [Diseño arquitectónico](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Dise%C3%B1o-arquitect%C3%B3nico)
+- [Diseño arquitectónico](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Documento-y-dise%C3%B1o-arquitect%C3%B3nico)
 
 ## 1.7 Modelo de datos
-- [Diseño arquitectónico](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Dise%C3%B1o-arquitect%C3%B3nico)
+- [Diseño arquitectónico](https://github.com/misw4203-202612-equipo6/vinilos/wiki/Documento-y-dise%C3%B1o-arquitect%C3%B3nico)
 
 ## 1.8 Modelo de GUI
 - [Wireframe](https://github.com/user-attachments/files/26338043/wireframe.pdf)
