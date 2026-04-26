@@ -39,6 +39,7 @@ Revisar el estado del sprint, validar los entregables de la semana 4 y definir a
 * Se prioriza la estabilidad del APK sobre la inclusión de nuevas funcionalidades.  
 * Se decide no subir ajustes ni desarrollos nuevos. Dejar con las funcionalidades actuales correctamente documentadas.  
 * La retrospectiva del proyecto será incluida en la wiki del repositorio.
+* Comunicación continua en canal de Slak
 * Todos los entregables deberán estar actualizados antes de la fecha límite definida.  
 
 ---
@@ -71,7 +72,8 @@ Acción: realizar pruebas cruzadas entre los miembros del equipo.
 
 **¿Qué se puede mejorar?**  
 * Mejor distribución de tareas desde el inicio del sprint.  
-* Mayor dominio técnico en Kotlin para agilizar el desarrollo.  
+* Mayor dominio técnico en Kotlin para agilizar el desarrollo. 
+* Respuesta más rápida a los chats de Slack 
 
 **Acciones de mejora**  
 * Definir tareas más específicas desde el inicio de cada sprint.  
@@ -94,6 +96,8 @@ Acción: realizar pruebas cruzadas entre los miembros del equipo.
 
 ---
 
-## Evidencia
+## Evidencias
+
+<img width="1375" height="764" alt="imagen" src="https://github.com/user-attachments/assets/45816bac-075d-460a-ac64-2b8441877ee4" />
 
 <img width="1395" height="886" alt="imagen" src="https://github.com/user-attachments/assets/c6edfabd-580e-4454-b825-ea4234204607" />
