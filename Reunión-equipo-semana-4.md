@@ -63,24 +63,6 @@ Acción: realizar pruebas cruzadas entre los miembros del equipo.
 
 ---
 
-## Retrospectiva del Sprint
-
-**¿Qué salió bien?**  
-* Se logró entregar el APK en el tiempo establecido.  
-* Buena colaboración del equipo en el uso de GitFlow.  
-* Comunicación constante durante el desarrollo.  
-
-**¿Qué se puede mejorar?**  
-* Mejor distribución de tareas desde el inicio del sprint.  
-* Mayor dominio técnico en Kotlin para agilizar el desarrollo. 
-* Respuesta más rápida a los chats de Slack 
-
-**Acciones de mejora**  
-* Definir tareas más específicas desde el inicio de cada sprint.  
-* Fortalecer conocimientos técnicos mediante estudio conjunto.  
-
----
-
 ## Comentarios adicionales
 
 * El equipo considera que se cumplieron los objetivos principales del sprint.  
