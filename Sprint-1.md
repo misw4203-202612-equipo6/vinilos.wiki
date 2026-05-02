@@ -16,3 +16,9 @@ https://drive.google.com/file/d/1kk5-fFi1iQeXe0gRz8HRU3mEEwjGy7kv/view?usp=shari
 
 https://github.com/user-attachments/assets/4ecbc77c-4fc7-4da3-9798-6ee61600bb53
 
+## Burn down chart - Sprint 1
+
+<img width="2108" height="772" alt="Sprint 1-burndown" src="https://github.com/user-attachments/assets/787d66d8-895f-41b5-8ec4-21c14c211a3b" />
+
+
+
