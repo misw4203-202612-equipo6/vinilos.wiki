@@ -255,7 +255,7 @@ Las pruebas se considerarán finalizadas cuando se cumplan las siguientes condic
 - La aplicación presenta un comportamiento estable (sin crashes en escenarios principales)
 
 ### 3.6 Duración de la ejecución de las pruebas
-La ejecución de las pruebas se aplicará 
+La ejecución de pruebas se realizará durante la segunda semana de cada sprint, sobre la versión candidata a release. Las pruebas automatizadas con Compose UI Test se ejecutarán al integrar cambios en la rama principal del sprint, mediante Pull Request. Las pruebas manuales E2E y el análisis de desempeño se realizarán en los últimos tres días antes del cierre del sprint.
 
 ### 3.7 Herramientas de prueba
 Para la ejecución de la estrategia de pruebas de la aplicación Vinilos se utilizarán herramientas que soportan tanto la automatización de pruebas como la gestión de defectos.
