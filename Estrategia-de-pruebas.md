@@ -277,3 +277,39 @@ Se utilizará GitHub Issues para el registro, seguimiento y control de defectos 
 - Clasificar defectos por severidad 
 - Hacer seguimiento a su resolución 
 - Mantener trazabilidad entre defectos y funcionalidades
+
+## 3.8 Análisis de desempeño y perfilamiento
+
+A partir del Sprint 2, la estrategia de pruebas incorpora actividades de análisis de desempeño orientadas a detectar problemas de rendimiento, uso excesivo de memoria y bloqueos del hilo principal (ANRs) en la aplicación.
+
+### 3.8.1 Herramienta
+
+Se utilizará **Android Profiler** (incluido en Android Studio) para la recolección de métricas en tiempo de ejecución. Las dimensiones evaluadas son:
+
+- **CPU:** tiempo de procesamiento por operación; detección de trabajo en el hilo principal.
+- **Memoria:** consumo de heap, detección de fugas de memoria (memory leaks) durante la navegación entre pantallas.
+- **Red:** latencia y tamaño de respuestas en el consumo de la API REST.
+
+### 3.8.2 Dispositivos de perfilamiento
+
+El análisis se realizará sobre tres dispositivos físicos Android con versiones y características distintas, con el objetivo de detectar variaciones de comportamiento según el hardware. Los dispositivos serán registrados en el reporte de desempeño al momento de la ejecución.
+
+| # | Dispositivo | Versión Android | Notas |
+|---|-------------|-----------------|-------|
+| 1 | _Completar_ | _Completar_     |       |
+| 2 | _Completar_ | _Completar_     |       |
+| 3 | _Completar_ | _Completar_     |       |
+
+### 3.8.3 Prevención de ANRs
+
+Se verificará que todas las operaciones de red y acceso a datos sean ejecutadas fuera del hilo principal, haciendo uso de coroutines (`viewModelScope.launch`, `Dispatchers.IO`). Cualquier operación bloqueante detectada en el hilo principal será registrada como defecto.
+
+### 3.8.4 Micro-optimizaciones y manejo de memoria
+
+- Se revisará el uso de `remember` y `LaunchedEffect` en composables para evitar recomposiciones innecesarias.
+- Se verificará la correcta cancelación de coroutines al salir de las pantallas.
+- Se utilizará **LeakCanary** o la vista de memoria de Android Profiler para confirmar que no existen fugas en el ciclo de vida de los ViewModels.
+
+### 3.8.5 Registro de resultados
+
+Los hallazgos relevantes del análisis de desempeño serán documentados como issues en GitHub, clasificados con la etiqueta `performance`. El reporte de resultados se adjuntará en la página del Sprint correspondiente.
