@@ -313,3 +313,10 @@ Se verificará que todas las operaciones de red y acceso a datos sean ejecutadas
 ### 3.8.5 Registro de resultados
 
 Los hallazgos relevantes del análisis de desempeño serán documentados como issues en GitHub, clasificados con la etiqueta `performance`. El reporte de resultados se adjuntará en la página del Sprint correspondiente.
+
+## 4. Resultados de las pruebas
+
+La siguiente imagen muestran los resultados de las pruebas E2E realizadas a la aplicación:
+
+<img width="881" height="575" alt="Screenshot 2026-05-03 at 11 50 25 PM" src="https://github.com/user-attachments/assets/8f5419f3-4967-4ac3-bb29-ced5e3dccbf7" />
+
