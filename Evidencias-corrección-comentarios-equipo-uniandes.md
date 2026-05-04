@@ -23,3 +23,9 @@ A continuación, se presentan las evidencias de los ajustes realizados para aten
 * **Ajuste**: Se terminaron de asignar las tareas de implementación que faltaban por asignado.
 * **Evidencia**: 
 ![Animation](https://github.com/user-attachments/assets/a14f133e-1504-42bb-baaf-8c77a11953cd)
+
+#  Corrección 4
+* **Calidad de la aplicación / Rúbrica 8**: Se reportan en el repositorio los resultados de la estrategia de pruebas.
+* **Comentarios**: Aun no se evidencia los resultados de la estrategia de pruebas.
+* **Ajuste**: Se muestran los resultados de las pruebas
+* **Evidencia**: 
