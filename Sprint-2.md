@@ -27,4 +27,6 @@ Implementar las funcionalidades de gestión de contenido de la aplicación Vinil
 ## Evidencia entrega producto – Sprint 2
 
 
-## Burn down chart – Sprint 2
+## Burn down chart 
+<img width="1448" height="1086" alt="burndown chart" src="https://github.com/user-attachments/assets/8515679e-0059-4b19-beed-03196c32d20e" />
+– Sprint 2
