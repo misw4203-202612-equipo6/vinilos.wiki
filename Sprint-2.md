@@ -11,6 +11,7 @@ Implementar las funcionalidades de gestión de contenido de la aplicación Vinil
 | HU07  | Crear un álbum                    | 5      |
 | HU08  | Asociar tracks con un álbum       | 5      |
 | HU10  | Agregar artistas favoritos        | 5      |
+| HU15  | Agregar un álbum a un artista     | 5      |
 | AT01  | Perfilamiento de desempeño        | 3      |
 | AT02  | Revisión técnica e integración    | 2      |
 
