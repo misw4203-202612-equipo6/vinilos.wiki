@@ -15,7 +15,7 @@ Implementar las funcionalidades de gestión de contenido de la aplicación Vinil
 | AT01  | Perfilamiento de desempeño        | 3      |
 | AT02  | Revisión técnica e integración    | 2      |
 
-**Total puntos Sprint 2:** 20
+**Total puntos Sprint 2:** 25
 
 ## Planeación
 
