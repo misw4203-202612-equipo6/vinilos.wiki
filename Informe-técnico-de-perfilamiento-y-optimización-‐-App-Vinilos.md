@@ -25,11 +25,6 @@ Perfilamiento ejecutado con Android Studio Profiler en escenarios de carga y scr
 - Process Memory (RSS, Allocated, File mappings, Java/Graphics).
 - Battery y Live Telemetry (corriente, actividad de hilos y consumo energético).
 
-[ADJUNTAR IMAGEN 2 - CPU/Threads]
-[ADJUNTAR IMAGEN 3 - Frame Lifecycle]
-[ADJUNTAR IMAGEN 4 - Memory]
-[ADJUNTAR IMAGEN 5 - Battery/Telemetry]
-
 ---
 
 ## 3. Versión sin micro-optimizaciones
@@ -58,7 +53,7 @@ Conclusión breve: se confirma jank severo por saturación del hilo principal y 
 
 <img width="921" height="122" alt="imagen" src="https://github.com/user-attachments/assets/ae13549c-1aff-4f4a-91ba-58f4acfc3b71" />
 
-####
+#### Telemetry
 <img width="921" height="286" alt="imagen" src="https://github.com/user-attachments/assets/f1635308-5caf-4634-b0b5-6662b62d79b9" />
 
 
@@ -95,7 +90,7 @@ Conclusión: es el escenario más crítico de la línea base. La interfaz se con
 - Telemetría: memoria total 142.2 MB, Graphics 56.4 MB, Code 29.7 MB.
 - Batería: demanda de corriente irregular por ráfagas de carga CPU/GPU.
 
-Conclusión breve: aunque el hardware es superior, la versión base aún muestra jank e ineficiencia gráfica.
+Conclusión: aunque el hardware es superior, la versión base aún muestra jank e ineficiencia gráfica.
 
 #### Display/Threads
 <img width="921" height="276" alt="imagen" src="https://github.com/user-attachments/assets/c998d842-0d79-4b2b-8675-c2cb105c2701" />
@@ -125,7 +120,7 @@ Conclusión breve: aunque el hardware es superior, la versión base aún muestra
 - Telemetría: CPU 4%, memoria total 93.5 MB, Java 12.2 MB, Graphics 26.4 MB.
 - Batería: curva de corriente más plana, sin picos agresivos.
 
-Conclusión breve: mejora de estabilidad visual y eficiencia general, limitada por techo de hardware antiguo.
+Conclusión: mejora de estabilidad visual y eficiencia general, limitada por techo de hardware antiguo.
 
 #### Optimizado Frame Lifecycle
 <img width="921" height="260" alt="imagen" src="https://github.com/user-attachments/assets/77579085-4d76-4758-b013-3ea089fd21c2" />
@@ -154,7 +149,7 @@ Conclusión breve: mejora de estabilidad visual y eficiencia general, limitada p
 - Batería: picos de corriente más suavizados respecto a la línea base.
 - Telemetría: memoria total ~130 MB, Java 10.3 MB, Graphics 43.3 MB; hilos más espaciados.
 
-Conclusión breve: se mejora la fluidez y estabilidad, aunque el hilo principal sigue siendo sensible a carga de render en este segmento.
+Conclusión: se mejora la fluidez y estabilidad, aunque el hilo principal sigue siendo sensible a carga de render en este segmento.
 
 #### Optimizado Frame Lifecycle
 <img width="921" height="494" alt="imagen" src="https://github.com/user-attachments/assets/6d1c2eea-708e-4f82-9104-128b3ce4ea07" />
