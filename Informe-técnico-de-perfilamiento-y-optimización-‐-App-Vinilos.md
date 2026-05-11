@@ -207,7 +207,7 @@ Conclusión: mejor resultado global; experiencia fluida y uso de recursos más e
 
 ---
 
-## 6. Conclusiones
+## 5. Conclusiones
 
 - El perfilamiento en hardware real permitió identificar cuellos de botella que no siempre se evidencian en emulador.
 - El problema dominante fue la latencia en ciclo de cuadros (UI thread + render + recomposición), no fugas de memoria.
