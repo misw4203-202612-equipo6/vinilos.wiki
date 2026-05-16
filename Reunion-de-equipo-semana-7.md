@@ -81,9 +81,7 @@ Cerrar formalmente la iteracion 2 con una retrospectiva basada en velocidad real
 
 ## Evidencias
 
-> _Capturas de pantalla de Slack (coordinacion diaria), enlace de burn down chart, evidencia de coevaluacion, reporte de perfilamiento y resultados de pruebas (E2E, reconocimiento y accesibilidad)._ 
 
 ---
 
-**Fecha de elaboracion:** 11/05/2026
 **Estado:** Aprobado
