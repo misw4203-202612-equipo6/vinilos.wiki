@@ -1,6 +1,6 @@
 Ahora teniendo en cuenta el proyecto y las nuevas funcionalidades agregadas. Ve necesario actualizar la documentación tecnicas. Adjunto
 
-# Arquitectura de Software del proyecto Vinilos - Sprint 3
+# Arquitectura de Software del proyecto Vinilos
 
 ## 1. Descripción general de la arquitectura
 
@@ -48,7 +48,7 @@ Flujo implementado de referencia (catálogo de álbumes):
 
 ### 2.2 Diagrama de Paquetes
 
-<img width="1819" height="1049" alt="imagen" src="https://github.com/user-attachments/assets/ce9bb193-43f4-402d-8ee5-355dc9474afd" />
+<img width="1848" height="1146" alt="imagen" src="https://github.com/user-attachments/assets/83de9937-8c8d-416b-ab39-d54c808f99df" />
 
 
 ### 2.3 Diagrama de contexto del sistema
