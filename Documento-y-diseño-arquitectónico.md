@@ -63,8 +63,12 @@ Flujo implementado de referencia (catálogo de álbumes):
 
 ### 2.4 Diagrama de dominio simplificado (modelos de negocio)
 
-<img width="714" height="937" alt="imagen" src="https://github.com/user-attachments/assets/d8d29dfd-c39e-46a4-95f5-9ae44c255ad6" />
+<img width="1036" height="815" alt="imagen" src="https://github.com/user-attachments/assets/4fccd46f-c8cf-4a85-8efa-0e5071e2edd7" />
 
+
+El diagrama muestra las entidades centrales del dominio Vinilos y sus relaciones. `Performer` es una interfaz implementada por `Musician` y `Band`, lo que permite que tanto músicos como bandas sean asociados a álbumes y coleccionistas de forma uniforme. `Album` agrega `Track`s y recibe `Comment`s. `Collector` puede tener álbumes en su colección y artistas favoritos; la relación con `Album` es una clase de asociación (`CollectorAlbum`) que registra el precio y estado de cada ítem en la colección. Los objetos de valor `Genre` y `RecordLabel` restringen los valores válidos del álbum.
+
+> **Nota:** `genre` y `recordLabel` se almacenan como `String` en la app móvil (serializados desde la API REST). Los enums representan los valores de dominio válidos definidos en el backend.
 
 ---
 
