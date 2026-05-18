@@ -1,4 +1,6 @@
-# Arquitectura de Software del proyecto Vinilos - Sprint 1
+Ahora teniendo en cuenta el proyecto y las nuevas funcionalidades agregadas. Ve necesario actualizar la documentación tecnicas. Adjunto
+
+# Arquitectura de Software del proyecto Vinilos - Sprint 3
 
 ## 1. Descripción general de la arquitectura
 
@@ -8,18 +10,23 @@ El sistema Vinilos está compuesto por dos subsistemas:
 1. Aplicación móvil Android en Kotlin con Jetpack Compose.
 2. API REST en NestJS con TypeORM y PostgreSQL.
 
-El foco de desarrollo del Sprint 1 está en la aplicación móvil. El backend se usa como guía de dominio y de contratos de API para soportar la integración de endpoints necesarios durante el sprint.
+El foco de desarrollo es la aplicación móvil. El backend se usa como guía de dominio y de contratos de API para soportar la integración de endpoints necesarios. La arquitectura se ha mantenido estable desde Sprint 1 y se ha expandido de forma incremental en Sprint 2 (HU03–HU09) y Sprint 3 (HU10, HU11, HU15).
 
 ### 1.2 Aplicación del patrón MVVM
 La app móvil implementa una estructura MVVM con separación explícita de capas:
 
 - Model:
-  - Album, Performer, Collector, Track, Comment.
+  - Album, AlbumRequest, Performer, PerformerItem, Musician, Band, Collector, CollectorAlbumRequest, Track, Comment.
 - View:
-  - Home, AlbumListScreen, PerformerListScreen, CollectorListScreen.
-  - Existen archivos para AlbumDetailScreen, PerformerDetailScreen, CollectorDetailScreen y AlbumEditorScreen, actualmente sin lógica implementada.
+  - Home, AlbumListScreen, AlbumDetailScreen, AlbumFormScreen, AlbumEditorScreen, AlbumArtistFormScreen.
+  - ArtistListScreen, ArtistDetailScreen, ArtistAlbumFormScreen.
+  - CollectorListScreen, CollectorDetailScreen, CollectorAlbumFormScreen, CollectorArtistFormScreen.
+  - TrackFormScreen.
 - ViewModel:
-  - AlbumViewModel, PerformerListScreenViewModel, CollectorListScreenViewModel.
+  - AlbumListScreenViewModel, AlbumDetailScreenViewModel, AlbumFormViewModel, AlbumArtistFormViewModel.
+  - PerformerListScreenViewModel, PerformerDetailScreenViewModel, ArtistAlbumFormViewModel.
+  - CollectorListScreenViewModel, CollectorDetailScreenViewModel, CollectorAlbumFormViewModel, CollectorArtistFormViewModel.
+  - TrackFormScreenViewModel.
 
 ### 1.3 Flujo de datos
 Flujo implementado de referencia (catálogo de álbumes):
@@ -79,8 +86,7 @@ Beneficio:
 ### 3.2 Repository
 Implementación:
 
-- En móvil: AlbumRepository (implementado).
-- En móvil: PerformerRepository y CollectorRepository (pendiente).
+- En móvil: AlbumRepository, PerformerRepository, CollectorRepository, MusicianRepository, BandRepository (todos implementados).
 - En backend: repositorios TypeORM inyectados en servicios de dominio.
 
 Problema que resuelve:
@@ -90,9 +96,8 @@ Problema que resuelve:
 ### 3.3 Service Adapter
 Implementación:
 
-- AlbumService (contrato de endpoints con Retrofit, implementado).
-- RetrofitInstance (configuración HTTP y serialización, implementado con BASE_URL placeholder).
-- Servicios para performers y collectors (pendiente en mobile_app).
+- AlbumService, PerformerService, CollectorService, MusicianService, BandService (todos implementados con Retrofit).
+- RetrofitInstance (configuración HTTP y serialización, implementado).
 
 Problema que resuelve:
 - Encapsula detalles de comunicación remota.
@@ -100,7 +105,7 @@ Problema que resuelve:
 
 ---
 
-## Apéndice A - Endpoints backend de referencia para Sprint 1
+## Apéndice A - Endpoints backend de referencia (MVP completo)
 
 - Álbumes: GET /albums, GET /albums/{albumId}, POST /albums, PUT /albums/{albumId}, DELETE /albums/{albumId}
 - Tracks por álbum: GET /albums/{albumId}/tracks, POST /albums/{albumId}/tracks, PUT /albums/{albumId}/tracks/{trackId}, DELETE /albums/{albumId}/tracks/{trackId}
