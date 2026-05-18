@@ -81,6 +81,7 @@ Cerrar formalmente la iteracion 2 con una retrospectiva basada en velocidad real
 
 ## Evidencias
 
+<img width="1295" height="694" alt="imagen" src="https://github.com/user-attachments/assets/56751de8-a671-48cb-97b2-abb9672262dc" />
 
 ---
 
