@@ -73,6 +73,8 @@ Para lograr este propósito, se plantean los siguientes objetivos:
 - **Implementar pruebas automatizadas para regresión:** Diseñar e implementar pruebas automatizadas utilizando Compose UI Test (herramienta oficial de Android) sobre los flujos críticos de la aplicación, con el objetivo de detectar regresiones y validar de manera continua la estabilidad del sistema en nuevas versiones.
 - **Detectar defectos en la interfaz y experiencia de usuario:** Identificar problemas relacionados con la interfaz gráfica, la navegación y la interacción del usuario, priorizando la detección de errores que afecten la usabilidad y la consistencia visual de la aplicación.
 - **Garantizar la estabilidad de la aplicación:** Evaluar el comportamiento de la aplicación ante diferentes escenarios de uso, con el fin de detectar fallos críticos como cierres inesperados, bloqueos o comportamientos inconsistentes.
+- **Evaluar la accesibilidad de la aplicación:** A partir del Sprint 3, ejecutar el análisis de accesibilidad con Accessibility Scanner sobre los flujos de las 8 historias del MVP, identificar hallazgos por severidad y corregir los críticos antes del release final.
+- **Ejecutar pruebas de reconocimiento:** Complementar la cobertura de pruebas mediante sesiones de reconocimiento aleatorio y de exploración sistemática, con el fin de detectar defectos no cubiertos por los casos E2E formales y ampliar la cobertura funcional antes del cierre del MVP.
 
 ## 2.2 Duración de la iteración de pruebas
 
@@ -164,6 +166,23 @@ Se validará la correcta visualización de los componentes de la interfaz, inclu
 - Consistencia entre pantallas 
 - Comportamiento visual ante cambios de datos
 
+### 2.4.3.5 Pruebas de accesibilidad (Sprint 3)
+A partir del Sprint 3, se ejecutarán pruebas de accesibilidad sobre las pantallas del MVP utilizando Accessibility Scanner. El objetivo es verificar que la aplicación cumple buenas prácticas de diseño universal, evaluando:
+- Etiquetas de contenido (`contentDescription`) presentes en todos los elementos interactivos
+- Relación de contraste de texto y componentes visuales
+- Tamaño mínimo de objetivos táctiles (48 dp recomendado)
+- Orden de foco y compatibilidad con lectores de pantalla (TalkBack)
+
+Los hallazgos serán documentados como issues en GitHub con etiqueta `accesibilidad` y clasificados por severidad.
+
+### 2.4.3.6 Pruebas de reconocimiento (Sprint 3)
+Se ejecutarán dos modalidades de pruebas de reconocimiento como complemento a la cobertura E2E formal:
+
+- **Aleatorias:** el tester navega la aplicación sin guión previo, registrando rutas, datos usados y anomalías encontradas.
+- **Exploración sistemática:** se definen categorías de exploración (flujos de datos, estados de error, navegación inversa, rotación de pantalla, etc.) y se recorre cada categoría de forma deliberada.
+
+Ambas modalidades se documentan en un inventario de sesiones y los defectos detectados se reportan como issues en GitHub.
+
 ## 2.5 Distribución de esfuerzo
 
 La distribución del esfuerzo en la estrategia de pruebas para la aplicación Vinilos se centra en la validación del frontend, con un enfoque en la interfaz gráfica (GUI), la navegación y los flujos funcionales desde la perspectiva del usuario.
@@ -172,13 +191,16 @@ En una primera etapa, se realizarán pruebas exploratorias manuales, las cuales 
 Posteriormente, una parte significativa del esfuerzo se destinará a la ejecución de pruebas funcionales E2E manuales, las cuales constituyen el principal mecanismo de validación de la aplicación. Estas pruebas cubrirán los flujos críticos relacionados con la consulta, creación y asociación de entidades (álbumes, artistas y coleccionistas), asegurando que la aplicación cumple con los requerimientos funcionales desde el punto de vista del usuario.
 Finalmente, se destinará un esfuerzo considerable a la implementación y ejecución de pruebas automatizadas con Compose UI Test (herramienta oficial de Android), enfocadas en los flujos críticos previamente identificados. Estas pruebas permitirán validar de forma repetible nuevas versiones de la aplicación, detectar regresiones y garantizar la estabilidad del sistema a lo largo del tiempo.
 A diferencia de estrategias más orientadas a automatización masiva, en este caso la automatización se aplicará de manera selectiva, priorizando escenarios estables y de alto impacto, mientras que la validación funcional seguirá dependiendo en gran medida de la ejecución manual.
+A partir del Sprint 3, la distribución incorpora esfuerzo dedicado a pruebas de accesibilidad y pruebas de reconocimiento (aleatorias y de exploración sistemática), exigidas para la entrega del MVP final.
 
-| Nivel   | Tipo de prueba                         | Técnica       | Herramienta | Objetivo                                                                 | Esfuerzo |
-|--------|----------------------------------------|--------------|------------|-------------------------------------------------------------------------|----------|
-| Sistema | Exploratorias                          | Manual        | N/A        | Comprender la aplicación, descubrir escenarios y detectar defectos tempranos | 15%      |
-| Sistema | Funcional E2E (flujos principales)     | Manual        | N/A        | Validar funcionalidades desde la perspectiva del usuario final           | 50%      |
-| Sistema | Funcional E2E (flujos críticos)        | Automatizada  | Compose UI Test (herramienta oficial de Android)   | Detectar regresiones y validar comportamiento en nuevas versiones        | 30%      |
-| Sistema | Validaciones negativas                 | Automatizada  | Compose UI Test (herramienta oficial de Android)   | Verificar manejo de errores y entradas inválidas                         | 5%       |
+| Nivel   | Tipo de prueba                                       | Técnica       | Herramienta                                | Objetivo                                                                               | Esfuerzo |
+|---------|------------------------------------------------------|---------------|--------------------------------------------|----------------------------------------------------------------------------------------|----------|
+| Sistema | Exploratorias                                        | Manual        | N/A                                        | Comprender la aplicación, descubrir escenarios y detectar defectos tempranos           | 10%      |
+| Sistema | Funcional E2E (flujos principales)                   | Manual        | N/A                                        | Validar funcionalidades desde la perspectiva del usuario final                         | 35%      |
+| Sistema | Funcional E2E (flujos críticos)                      | Automatizada  | Compose UI Test (herramienta oficial de Android) | Detectar regresiones y validar comportamiento en nuevas versiones                | 25%      |
+| Sistema | Validaciones negativas                               | Automatizada  | Compose UI Test (herramienta oficial de Android) | Verificar manejo de errores y entradas inválidas                                 | 5%       |
+| Sistema | Accesibilidad (Sprint 3)                             | Manual        | Accessibility Scanner                      | Identificar hallazgos de accesibilidad en pantallas del MVP y corregir críticos        | 15%      |
+| Sistema | Reconocimiento – aleatorio y sistemático (Sprint 3)  | Manual        | N/A                                        | Ampliar cobertura con exploración no guionizada y por categorías                       | 10%      |
 
 ## 3. Estrategia de ejecución
 La ejecución de las pruebas para la aplicación Vinilos se realizará mediante un enfoque iterativo, combinando pruebas manuales y automatizadas a lo largo del ciclo de desarrollo, con énfasis en la validación de flujos funcionales desde la perspectiva del usuario.
@@ -253,6 +275,9 @@ Las pruebas se considerarán finalizadas cuando se cumplan las siguientes condic
 - Los defectos de severidad mayor han sido corregidos o documentados con un plan de acción 
 - Las pruebas automatizadas (Compose UI Test (herramienta oficial de Android)) se ejecutan sin fallos en los flujos críticos   
 - La aplicación presenta un comportamiento estable (sin crashes en escenarios principales)
+- *(Sprint 3)* Se han ejecutado las pruebas de reconocimiento aleatorias y de exploración sistemática definidas para el sprint
+- *(Sprint 3)* Se ha ejecutado el análisis de accesibilidad con Accessibility Scanner sobre las pantallas del MVP
+- *(Sprint 3)* Los hallazgos de accesibilidad de severidad crítica han sido corregidos antes del release
 
 ### 3.6 Duración de la ejecución de las pruebas
 La ejecución de pruebas se realizará durante la segunda semana de cada sprint, sobre la versión candidata a release. Las pruebas automatizadas con Compose UI Test se ejecutarán al integrar cambios en la rama principal del sprint, mediante Pull Request. Las pruebas manuales E2E y el análisis de desempeño se realizarán en los últimos tres días antes del cierre del sprint.
@@ -278,9 +303,18 @@ Se utilizará GitHub Issues para el registro, seguimiento y control de defectos 
 - Hacer seguimiento a su resolución 
 - Mantener trazabilidad entre defectos y funcionalidades
 
+### 3.7.3 Análisis de accesibilidad
+
+A partir del Sprint 3 se utilizará **Accessibility Scanner** (aplicación de Google para Android) para detectar problemas de accesibilidad en la interfaz de la aplicación. Esta herramienta permite:
+- Analizar la pantalla activa e identificar problemas de contraste, etiquetas faltantes y tamaño de objetivos táctiles
+- Generar un reporte de hallazgos clasificados por tipo y severidad
+- Complementar el análisis estático de LINT con validación en tiempo de ejecución sobre el dispositivo
+
+Los resultados serán reportados como issues en GitHub con la etiqueta `accesibilidad`.
+
 ## 3.8 Análisis de desempeño y perfilamiento
 
-A partir del Sprint 2, la estrategia de pruebas incorpora actividades de análisis de desempeño orientadas a detectar problemas de rendimiento, uso excesivo de memoria y bloqueos del hilo principal (ANRs) en la aplicación.
+A partir del Sprint 2, la estrategia de pruebas incorpora actividades de análisis de desempeño orientadas a detectar problemas de rendimiento, uso excesivo de memoria y bloqueos del hilo principal (ANRs) en la aplicación. orientadas a detectar problemas de rendimiento, uso excesivo de memoria y bloqueos del hilo principal (ANRs) en la aplicación.
 
 ### 3.8.1 Herramienta
 
@@ -313,6 +347,74 @@ Se verificará que todas las operaciones de red y acceso a datos sean ejecutadas
 ### 3.8.5 Registro de resultados
 
 Los hallazgos relevantes del análisis de desempeño serán documentados como issues en GitHub, clasificados con la etiqueta `performance`. El reporte de resultados se adjuntará en la página del Sprint correspondiente.
+
+## 3.9 Pruebas de accesibilidad (Sprint 3)
+
+A partir del Sprint 3, se incorporan pruebas de accesibilidad como parte formal de la estrategia, con el objetivo de asegurar que la aplicación sigue buenas prácticas de diseño universal para todos los usuarios.
+
+### 3.9.1 Alcance
+
+Se analizarán las pantallas correspondientes a las 8 historias de usuario del MVP:
+
+| Historia | Pantalla(s) |
+|----------|-------------|
+| HU01–HU06 | Listados y detalles de álbumes, artistas y coleccionistas |
+| HU07 | Formulario de creación de álbum |
+| HU08 | Gestión de tracks de un álbum |
+| HU10 | Selección de artistas favoritos |
+| HU11 | Agregar álbum a coleccionista |
+
+### 3.9.2 Herramienta y criterios evaluados
+
+Se utilizará **Accessibility Scanner** ejecutado sobre cada pantalla en un dispositivo físico. Los criterios evaluados son:
+
+- **Etiquetas de contenido:** todos los elementos interactivos (botones, íconos, imágenes) deben tener `contentDescription` definido.
+- **Contraste:** relación mínima de contraste 4.5:1 para texto normal y 3:1 para texto grande.
+- **Tamaño de objetivos táctiles:** mínimo 48 × 48 dp para elementos interactivos.
+- **Orden de foco:** la navegación con TalkBack debe seguir un orden lógico y comprensible.
+
+### 3.9.3 Registro de hallazgos
+
+- Los hallazgos se documentan como issues en GitHub con etiqueta `accesibilidad`.
+- Se clasifica cada hallazgo como: **Crítico** (bloquea la interacción), **Mayor** (dificulta el uso) o **Menor** (mejora recomendada).
+- Los hallazgos críticos deben corregirse antes de la PR final del MVP; los mayores antes del release.
+- Se publica un reporte consolidado en la wiki del sprint con capturas de Accessibility Scanner.
+
+## 3.10 Pruebas de reconocimiento (Sprint 3)
+
+Se ejecutarán dos modalidades de pruebas de reconocimiento sobre builds de Sprint 3 para detectar defectos no cubiertos por los casos E2E formales.
+
+### 3.10.1 Pruebas de reconocimiento aleatorias
+
+El tester navega la aplicación sin guión previo, siguiendo rutas no planificadas. Por cada sesión se registra:
+
+- Ruta navegada (pantallas visitadas en orden)
+- Datos ingresados (si aplica)
+- Comportamiento observado y resultado (éxito / anomalía)
+- Defectos encontrados (si aplica)
+
+Se ejecutarán mínimo **2 sesiones aleatorias** por tester antes del cierre del sprint.
+
+### 3.10.2 Exploración sistemática
+
+Se definen categorías de exploración predefinidas que guían al tester de forma deliberada:
+
+| Categoría | Descripción |
+|-----------|-------------|
+| Flujos de datos vacíos | Navegar pantallas sin datos cargados o con respuestas vacías |
+| Estados de error de red | Simular pérdida de conexión durante carga o guardado |
+| Navegación inversa | Usar botón atrás y navegación al home en distintos puntos |
+| Rotación de pantalla | Rotar el dispositivo en cada pantalla y verificar estado |
+| Inputs extremos | Ingresar textos muy largos, caracteres especiales o campos vacíos |
+| Flujos combinados | Encadenar múltiples acciones de escritura y consulta sin reiniciar |
+
+Por cada categoría se documenta: pantallas cubiertas, pasos ejecutados, resultado y defectos detectados.
+
+### 3.10.3 Registro y reporte
+
+- Los defectos encontrados se reportan como issues en GitHub con etiqueta `reconocimiento`.
+- El inventario de sesiones (aleatorias y sistemáticas) se publica en la wiki del sprint.
+- El reporte incluye: número de sesiones, pantallas cubiertas, defectos encontrados y estado de resolución.
 
 ## 4. Resultados de las pruebas
 
