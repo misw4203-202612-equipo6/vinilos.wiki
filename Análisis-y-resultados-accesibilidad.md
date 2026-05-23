@@ -1,4 +1,4 @@
-# Reporte de Accesibilidad - Antes y después de Correcciones
+# Reporte de accesibilidad - Antes y después de Correcciones
 
 **Dispositivo de prueba:** Xiaomi Mi A3 · Android 11 (API 30)  
 **Herramienta:** Accessibility Scanner (Google)  
