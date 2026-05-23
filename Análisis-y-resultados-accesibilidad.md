@@ -1,4 +1,4 @@
-# Reporte de Accesibilidad — Antes y Después de Correcciones
+# Reporte de Accesibilidad - Antes y después de Correcciones
 
 **Dispositivo de prueba:** Xiaomi Mi A3 · Android 11 (API 30)  
 **Herramienta:** Accessibility Scanner (Google)  
@@ -31,8 +31,7 @@ Sin hallazgos. Sin cambios.
 
 | | Antes | Después |
 |---|---|---|
-| Evidencia | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/9d017698-e704-4375-8847-9968408067da" />
- | *(imagen)* |
+| Evidencia | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/9d017698-e704-4375-8847-9968408067da" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/65a55b5a-f100-4b85-8cb2-1179662603ae" /> |
 
 ---
 
@@ -53,10 +52,8 @@ Sin hallazgos. Sin cambios.
 | | Antes | Después |
 |---|---|---|
 | Vista general | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/bcb0fa7c-64ae-4338-bd89-20e4de171a19" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/69a6e758-0ef9-41e7-bbe7-98cadd2a9da8" /> |
-| Detalle contraste | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/23dd22bf-bf1e-4aad-b630-6e02a5fff959" />
-| *(imagen)* |
-| Detalle texto no expuesto | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/156ca92c-197f-4f10-847e-ec330911b238" />
-| *(imagen)* |
+| Detalle contraste | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/23dd22bf-bf1e-4aad-b630-6e02a5fff959" /> | Solucionado |
+| Detalle texto no expuesto | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/156ca92c-197f-4f10-847e-ec330911b238" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/e6e6512d-c10f-49ef-9d5b-3e918a44c5b7" /> |
 
 ---
 
@@ -66,7 +63,7 @@ Sin hallazgos. Sin cambios.
 
 | | Antes | Después |
 |---|---|---|
-| Evidencia | *(imagen)* | *(imagen)* |
+| Evidencia | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/0b115cf7-c0b6-45f7-b2fa-c9224becc020" /> |  <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/0a665107-1198-4ce7-a2d9-14169dcfc67a" /> |
 
 ---
 
@@ -81,7 +78,7 @@ Sin hallazgos. Sin cambios.
 
 | | Antes | Después |
 |---|---|---|
-| Vista general | *(imagen)* | *(imagen)* |
+| Vista general | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/0b34b2f7-1912-4639-b292-2c6e87ad08cf" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/d8ac574c-9d40-44b1-8d3e-55e13f812982" /> |
 
 ---
 
