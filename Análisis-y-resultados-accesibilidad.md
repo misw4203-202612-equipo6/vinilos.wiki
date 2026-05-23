@@ -122,7 +122,7 @@ Evaluación no completada (error del escáner). Corrección proactiva en contras
 
 | | Antes | Después |
 |---|---|---|
-| Evidencia error scanner | *(imagen)* | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/9011235e-f3e9-4406-bc5c-a5adc530fa02" /> 
+| Evidencia error scanner | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/5c6bf9ec-5ea5-4cad-9dc9-afdfa6392904" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/9011235e-f3e9-4406-bc5c-a5adc530fa02" /> 
 
 ---
 
