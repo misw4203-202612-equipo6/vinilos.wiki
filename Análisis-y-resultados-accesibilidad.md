@@ -153,3 +153,19 @@ Evaluación no completada (error del escáner). Corrección proactiva en contras
 | `ui/view/AlbumArtistFormScreen.kt` | Agregar artista al álbum |
 | `ui/view/ArtistAlbumFormScreen.kt` | Agregar álbum al artista |
 | `ui/view/CollectorAlbumFormScreen.kt` | Agregar álbum a colección |
+
+## Anexos
+### Visualización en emulador Resizable
+<img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/6364f217-3eb7-4616-9818-4a3b3855258b" />
+
+
+### Visualización Pixel 5
+<img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/33acfd60-15ae-4637-aac3-855ac6aba0bf" />
+
+
+### Visualización Pixel 9
+<img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/934734b3-d7ce-46d5-ac62-0f6601558612" />
+
+<img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/51a4cdc6-f342-4433-a1ab-5b4928cf9d5b" />
+
+
