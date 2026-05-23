@@ -94,7 +94,7 @@ Evaluación no completada (error del escáner). Correcciones aplicadas proactiva
 
 | | Antes | Después |
 |---|---|---|
-| Evidencia error scanner | *(imagen)* | *(imagen)* |
+| Evidencia error scanner | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/ad956119-1918-4091-8a9f-8624fb96933b" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/be6d3a87-0e79-4525-916c-bc81aae1be49" /> |
 
 ---
 
@@ -135,7 +135,7 @@ Evaluación no completada (error del escáner). Corrección proactiva en contras
 
 | | Antes | Después |
 |---|---|---|
-| Vista general | *(imagen)* | *(imagen)* |
+| Vista general | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/c3cee79d-1a6d-4f27-a4e1-76d9fbba5855" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/7e87c6f3-919a-4531-85d5-1b0d297a41af" /> |
 
 ---
 
@@ -305,7 +305,7 @@ Evaluación no completada (error del escáner). Corrección proactiva en contras
 
 | | Antes | Después |
 |---|---|---|
-| Evidencia error scanner | *(imagen)* | *(imagen)* |
+| Evidencia error scanner | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/c9c75ba3-1c85-48ed-9df0-1d7c21af6efb" /> | <img width="320" height="693" alt="imagen" src="https://github.com/user-attachments/assets/043ce2fe-c804-45ff-a50f-1e8ac69042fe" /> |
 
 ---
 
