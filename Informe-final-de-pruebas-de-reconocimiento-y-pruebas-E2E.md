@@ -1,3 +1,5 @@
+# Reporte de pruebas de reconocimiento - Sprint 3
+
 ## Criterios de aceptación cubiertos
 
 | Criterio de aceptación | Estado | Evidencia en este documento |
@@ -382,6 +384,7 @@ El detalle de `Rubén Blades Bellido de Luna` muestra `No hay álbumes disponibl
 | Formulario agregar álbum | Campos y selectores principales | Cubierta con hallazgo visual |
 | Estabilidad ante eventos aleatorios | 42,100 eventos Monkey | Sin crash/ANR app detectado |
 | Restricción de Monkey dentro de la app | `-p com.example.vynils` + eventos de sistema en 0% | Cubierta |
+| Suite E2E instrumentada | 36/38 pruebas aprobadas en `Pixel_10_Pro` | Cubierta con 2 fallos a corregir |
 
 ---
 
@@ -390,6 +393,8 @@ El detalle de `Rubén Blades Bellido de Luna` muestra `No hay álbumes disponibl
 Durante Sprint 3 se ejecutaron seis sesiones de pruebas de reconocimiento sobre la app móvil `Vinilos`, combinando Monkey testing contenido dentro del paquete `com.example.vynils`, logcat y revisión visual de pantallas finales. En total se inyectaron **42,100 eventos** con seeds reproducibles. Todas las sesiones finalizaron correctamente con `// Monkey finished`, sin evidenciar `FATAL EXCEPTION` ni ANR asociados al proceso de la aplicación.
 
 La estabilidad general del build es aceptable bajo navegación aleatoria contenida. Los principales riesgos detectados no corresponden a crashes, sino a experiencia de usuario y consistencia funcional: pantallas de listado que pueden quedar en estado de carga sin mensaje de error o vacío, posible superposición/foco confuso en el formulario `Agregar Álbum`, y necesidad de validar si los estados vacíos de álbumes/tracks en el detalle de artista son correctos frente al dataset esperado.
+
+La suite E2E instrumentada ejecutada en `Pixel_10_Pro` obtuvo **36 de 38 pruebas aprobadas** en **1 min 45 s**. Los fallos observados corresponden a `F003_consultar_coleccionistas.permite_filtrar_por_nombre` y `F011_agregar_album_coleccionista.permite_asociar_album_cuando_precio_tiene_decimales`.
 
 Se recomienda priorizar la validación de estados de carga/error en listados, porque afecta la percepción de disponibilidad de la aplicación y puede ocultar fallas de integración con backend. También se recomienda agregar casos E2E o pruebas manuales sistemáticas para formularios con selectores, estados vacíos y navegación por drawer.
 
@@ -404,6 +409,7 @@ Se recomienda priorizar la validación de estados de carga/error en listados, po
 5. **Validar dataset de Sprint 3**, especialmente relaciones artista–álbum–tracks.
 6. **Limpiar o revisar tombstones antes de cada ejecución**, para diferenciar fallas reales de la app frente a artefactos previos del emulador.
 7. **Mantener seeds reproducibles** en la wiki para repetir sesiones que generen hallazgos.
+8. **Corregir los 2 casos E2E fallidos** antes de cerrar la suite como estable: filtro por nombre en coleccionistas y precio decimal al asociar álbum a coleccionista.
 
 ---
 
@@ -440,6 +446,10 @@ Se recomienda priorizar la validación de estados de carga/error en listados, po
 - `M-005-contained-final-screen.png`
 - `M-006-contained-final-screen.png`
 
+### Evidencia E2E
+
+- Captura de resultados E2E en `Pixel_10_Pro`.
+
 ---
 
 ## 12. Checklist final de aceptación
@@ -453,3 +463,62 @@ Se recomienda priorizar la validación de estados de carga/error en listados, po
 - [x] Defectos/candidatos registrados como issues.
 - [x] Resumen de cobertura incluido.
 - [x] Resumen de calidad listo para wiki del sprint.
+- [x] Resultados E2E instrumentados documentados.
+
+---
+
+## 13. Resultados de pruebas E2E instrumentadas
+
+La suite E2E instrumentada fue ejecutada en el emulador `Pixel_10_Pro`. Según la evidencia enviada, el resultado global fue **36/38 pruebas aprobadas** con duración total de **1 min 45 s**.
+
+| Métrica | Resultado |
+|---|---:|
+| Duración total | 1 min 45 s |
+| Pruebas aprobadas | 36 |
+| Pruebas totales | 38 |
+| Pruebas fallidas | 2 |
+| Dispositivo | `Pixel_10_Pro` |
+
+### Resumen por clase
+
+| Clase de prueba | Duración | Resultado |
+|---|---:|---:|
+| `F001_consultar_albumes` | 8 s | 3/3 |
+| `F002_consultar_artistas` | 5 s | 3/3 |
+| `F003_consultar_coleccionistas` | 5 s | 2/3 |
+| `F004_detalle_artista` | 8 s | 3/3 |
+| `F005_listado_coleccionista` | 8 s | 4/4 |
+| `F006_detalle_coleccionista` | 5 s | 3/3 |
+| `F007_crear_album` | 6 s | 4/4 |
+| `F008_asociar_track_album` | 8 s | 4/4 |
+| `F010_agregar_artista_coleccionista` | 6 s | 2/2 |
+| `F011_agregar_album_coleccionista` | 19 s | 2/3 |
+| `F015_agregar_album_artista` | 21 s | 6/6 |
+
+### Casos fallidos
+
+| Clase | Caso | Duración | Estado |
+|---|---|---:|---|
+| `F003_consultar_coleccionistas` | `permite_filtrar_por_nombre` | 2 s | Fallido |
+| `F011_agregar_album_coleccionista` | `permite_asociar_album_cuando_precio_tiene_decimales` | 12 s | Fallido |
+
+### Caso omitido
+
+| Clase | Caso | Duración | Estado |
+|---|---|---:|---|
+| `F004_detalle_artista` | `muestra_lista_de_musicos_si_el_artista_es_agrupacion` | 1 s | Omitido |
+
+### Casos aprobados observados
+
+| Clase | Casos aprobados |
+|---|---|
+| `F002_consultar_artistas` | `muestra_lista_con_nombre_y_foto`, `cada_elemento_tiene_opcion_ver_detalle`, `permite_filtrar_por_nombre` |
+| `F003_consultar_coleccionistas` | `cada_elemento_tiene_opcion_ver_detalle`, `muestra_lista_con_nombre` |
+| `F004_detalle_artista` | `muestra_lista_de_tracks_de_forma_simplificada`, `muestra_lista_de_albumes_del_artista`, `muestra_nombre_imagen_y_biografia` |
+| `F005_listado_coleccionista` | `muestra_titulo_y_listado_de_coleccionistas`, `permite_limpiar_filtro_y_restaurar_el_listado`, `permite_filtrar_el_listado_por_nombre_de_coleccionista`, `cada_elemento_del_listado_muestra_nombre_imagen_y_opcion_detalle` |
+| `F006_detalle_coleccionista` | `muestra_nombre`, `muestra_lista_de_artistas_favoritos`, `muestra_lista_de_albumes_en_su_coleccion` |
+| `F007_crear_album` | `cancelar_descarta_datos_y_retorna_a_la_vista_anterior`, `guardar_con_datos_validos_registra_album_y_muestra_feedback`, `guardar_valida_campos_obligatorios`, `presenta_formulario_con_campos_y_controles_requeridos` |
+| `F008_asociar_track_album` | `presenta_formulario_gestion_tracks_y_controles_requeridos`, `cancelar_descarta_cambios_y_retorna_a_la_vista_anterior`, `guardar_valida_datos_asocia_tracks_y_muestra_feedback`, `permite_agregar_multiples_tracks_y_visualiza_opciones_edicion_y_eliminacion` |
+| `F010_agregar_artista_coleccionista` | `permite_seleccionar_un_artista_guardar_y_reflejar_favoritos`, `cancelar_descarta_las_selecciones_y_no_modifica_favoritos` |
+| `F011_agregar_album_coleccionista` | `cancelar_descarta_el_album_seleccionado_y_no_modifica_coleccion`, `permite_seleccionar_album_guardar_y_actualizar_coleccion` |
+| `F015_agregar_album_artista` | `desde_detalle_artista_permite_agregar_album_filtra_asignados_y_guarda`, `desde_detalle_album_boton_atras_regresa_a_la_pantalla_anterior`, `desde_detalle_album_muestra_advertencia_si_todos_los_artistas_ya_estan_asignados`, `desde_detalle_album_permite_agregar_artista_filtra_asignados_y_guarda`, `desde_detalle_artista_boton_atras_regresa_a_la_pantalla_anterior`, `desde_detalle_artista_muestra_advertencia_si_todos_los_albumes_ya_estan_asignados` |
