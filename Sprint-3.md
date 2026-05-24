@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/38d2dbe4-2763-4c7d-aaa6-d290bdf8548d
 
 ## Burn down chart
 
-*(imagen burndown Sprint 3)*
+<img width="1089" height="590" alt="burndown chart" src="https://github.com/user-attachments/assets/7d018c70-9001-439b-b2c4-e114538eec86" />
 
 ## Análisis del Burn down chart – Sprint 3
 
