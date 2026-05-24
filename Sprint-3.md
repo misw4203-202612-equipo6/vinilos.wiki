@@ -26,6 +26,9 @@ Completar las funcionalidades de gestión de colección de la aplicación Vinilo
 
 https://github.com/misw4203-202612-equipo6/vinilos/releases
 
+https://github.com/user-attachments/assets/38d2dbe4-2763-4c7d-aaa6-d290bdf8548d
+
+
 ## Burn down chart
 
 *(imagen burndown Sprint 3)*
