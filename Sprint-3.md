@@ -22,7 +22,7 @@ Completar las funcionalidades de gestión de colección de la aplicación Vinilo
 - **Duración:** 2 semanas (Semana 7 y Semana 8)
 - **Criterio de terminado (DoD):** Historia implementada, pruebas automatizadas ejecutadas sin fallo en flujos críticos, defectos registrados como issues, código integrado en rama de sprint mediante Pull Request revisado. Para actividades técnicas: informe publicado en wiki con evidencia reproducible.
 
-## Evidencia entrega producto – Sprint 3
+## Evidencia entrega producto – Sprint 3 - Versión 2.0.0
 
 https://github.com/misw4203-202612-equipo6/vinilos/releases
 
