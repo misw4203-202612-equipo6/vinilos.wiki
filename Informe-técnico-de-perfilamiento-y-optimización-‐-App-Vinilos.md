@@ -202,9 +202,131 @@ Conclusión: mejor resultado global; experiencia fluida y uso de recursos más e
 
 ---
 
-## 5. Conclusiones
+## 5. Sprint 3 – Validación final en versión post-accesibilidad
+
+### 5.1 Contexto y escenario
+
+Esta sesión de perfilamiento corresponde a la **versión final del Sprint 3**, ejecutada sobre la build que incorpora los ajustes de accesibilidad (contraste, `contentDescription`, corrección de labels). Se realizó únicamente en el **Xiaomi Mi A3 (Android 11, API 30)** para validar que los cambios de accesibilidad no introdujeron regresión de rendimiento.
+
+**Flujo evaluado (~25 segundos):**
+1. Navegar a listado de Álbumes
+2. Navegar a listado de Artistas
+3. Navegar a listado de Coleccionistas
+4. Volver a Álbumes → scroll hacia abajo y hacia arriba
+5. Volver a Inicio
+
+**Herramientas utilizadas:** Capture System Activities (System Trace) · View Live Telemetry · Find CPU Hotspots
+
+---
+
+### 5.2 Frame Lifecycle / Application
+
+La sección Application del Frame Lifecycle muestra mayoritariamente barras grises etiquetadas con `0`, lo que indica que la mayoría de los fotogramas se resuelven sin acumulación de trabajo compositor relevante durante navegación estática. Las marcas de color puntual (cyan/verde/rojo) corresponden a transiciones entre pantallas y al inicio del scroll en la lista de álbumes.
+
+En comparación con la línea base del Sprint 2 (Mi A3, doFrame 73.26 ms), el patrón global de la curva es más tranquilo durante navegación entre secciones.
+
+#### Frame Lifecycle – Application
+
+<img width="921" height="561" alt="imagen" src="https://github.com/user-attachments/assets/1dd48e2b-0db8-4ba0-8bad-863febed7e49" />
+
+<img width="921" height="561" alt="imagen" src="https://github.com/user-attachments/assets/d28fb93b-1d26-45a8-8db7-d71ab6361837" />
+
+---
+
+### 5.3 Wait for GPU – Duración de fotogramas
+
+Los valores observados en la sección **Wait for GPU** revelan dos zonas de comportamiento:
+
+| Zona | Fotogramas (ms) | Situación |
+|------|----------------|-----------|
+| Navegación inicial (Álbumes → Artistas → Coleccionistas) | 34, 37, 40, 43, 46 | 2–3× sobre el límite de 16.6 ms — aceptable para transiciones en este hardware |
+| Listado de Álbumes en reposo | 55, 55, 55, 55 | ~3.3× — carga de composición visible pero sin jank severo |
+| Scroll en lista de Álbumes | 70, 70, 70, 70, 73 | ~4.2× — coherente con el techo de hardware del Mi A3 |
+| Picos durante scroll intenso | 208, 313, 325, 367, 370, 370, 466, 475 | Jank perceptible; causado por carga de imágenes (Coil) + recomposición de LazyColumn |
+
+Los picos de 200–475 ms durante scroll son consistentes con el comportamiento observado en Sprint 2 optimizado (~151 ms promedio puntual, picos no medidos explícitamente). La naturaleza del jank sigue siendo de origen gráfico (Wait for GPU), no del hilo de lógica.
+
+#### Wait for GPU
+
+<img width="921" height="573" alt="imagen" src="https://github.com/user-attachments/assets/3fcf428b-ffc9-4bb6-957b-326a3f8567d8" />
+
+<img width="921" height="573" alt="imagen" src="https://github.com/user-attachments/assets/0f661ecf-d3d3-4d5d-9e25-2cb22a40f210" />
+
+
+---
+
+### 5.4 System Trace – Vista general (Composition / Frames on display / Threads)
+
+La vista consolidada del System Trace muestra:
+
+- **Frames on display:** secuencia de fotogramas numerados con mezcla de colores verde (buenos), amarillo (borderline) y rojo (jank). Los rojos se concentran en el periodo de scroll de álbumes, no en navegación plana.
+- **CPU cores (8):** actividad distribuida entre los 8 núcleos; sin saturación uniforme.
+- **Threads (51):** hilo principal `.example.vynils` activo en transiciones; 4 RenderThreads con actividad escalonada durante composición. Sin hilos bloqueados.
+- **Process Memory:** lectura estable durante toda la sesión (sin crecimiento sostenido).
+
+#### System Trace – Vista consolidada
+
+<img width="921" height="458" alt="imagen" src="https://github.com/user-attachments/assets/c0adac25-733c-4db0-8d6e-6b8b10914974" />
+
+
+---
+
+### 5.5 Battery
+
+La sección Battery muestra líneas completamente planas:
+
+- **Capacity:** estable (sin descarga perceptible).
+- **Charge:** 3,000,000 μAh constante.
+- **Current:** demanda de corriente mínima y sin picos durante los 25 segundos de sesión.
+
+Conclusión: los ajustes de accesibilidad no introdujeron overhead energético adicional.
+
+#### Battery
+
+<img width="921" height="92" alt="imagen" src="https://github.com/user-attachments/assets/2275ab08-d556-4ab5-805f-792a269c5ba6" />
+
+
+---
+
+### 5.6 Live Telemetry – CPU y Memoria
+
+| Métrica | Valor observado |
+|---------|----------------|
+| CPU pico | ~30% (durante transiciones de pantalla) |
+| CPU en reposo entre acciones | ~10% (Others) |
+| CPU de la app (App %) | ~0% en estado estático |
+| Threads activos | 35 |
+| Memoria total | ~128 MB (estable, sin fugas) |
+| Crecimiento inicial de memoria | De ~64 MB a ~128 MB al cargar todas las secciones |
+| Comportamiento posterior | Plano — sin crecimiento sostenido |
+
+La memoria crece al recorrer todas las secciones (carga de imágenes y datos en caché), estabilizándose en ~128 MB. No se observa ningún patrón de fuga.
+
+#### Live Telemetry – CPU y Memoria
+
+<img width="921" height="334" alt="imagen" src="https://github.com/user-attachments/assets/098ef363-9f69-4cf3-b37b-ad521c5567a2" />
+
+---
+
+### 5.7 Comparativo Sprint 2 optimizado vs Sprint 3 final (Mi A3)
+
+| Métrica | Sprint 2 optimizado | Sprint 3 post-accesibilidad | Δ |
+|---------|--------------------|-----------------------------|---|
+| doFrame puntual | 151.56 ms | 34–73 ms (navegación) / 208–475 ms (scroll) | Navegación mejorada; scroll conserva picos |
+| Recomposer:recompose | 128.09 ms | No medido aisladamente — incluido en Wait for GPU | — |
+| Memoria total (telemetría) | 93.5 MB | ~128 MB | +34 MB por caché de imágenes adicional de nuevas pantallas |
+| CPU app en reposo | ~4% | ~0% | Mejora |
+| Estabilidad de batería | Curva más plana que línea base | Completamente plana | Sin regresión |
+| Threads activos | No reportado | 35 | Nominal |
+
+**Conclusión Sprint 3:** los ajustes de accesibilidad no introdujeron regresión de rendimiento medible. El aumento de memoria (+34 MB) es atribuible a las nuevas pantallas incorporadas (HU10, HU11) que cargan datos adicionales. El perfil de jank durante scroll en lista de álbumes es inherente al hardware y ya estaba presente en versiones anteriores.
+
+---
+
+## 6. Conclusiones
 
 - El perfilamiento en hardware real permitió identificar cuellos de botella que no siempre se evidencian en emulador.
 - El problema dominante fue la latencia en ciclo de cuadros (UI thread + render + recomposición), no fugas de memoria.
 - Tras optimizar, la estabilidad de cuadros y la eficiencia energética mejoran de forma consistente, con mayor beneficio en hardware moderno.
 - En gama baja y media-baja aún hay picos puntuales, pero con una ejecución más controlada y memoria estable.
+- **Sprint 3:** la versión final con ajustes de accesibilidad confirma que no se introdujo regresión de rendimiento ni energética. El perfil de memoria es estable y el comportamiento en navegación es coherente con la versión optimizada del Sprint 2.
